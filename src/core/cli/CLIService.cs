@@ -9,10 +9,11 @@ namespace SM64DSe.core.cli
     {
         public static void Run(string[] args)
         {
-            Parser.Default.ParseArguments<PatchOptions, CompileOptions, InsertDLsOptions, FileSystemOptions, GenerateOptions, BatchesOptions>(args)
+            Parser.Default.ParseArguments<PatchOptions, CompileOptions, InsertDLsOptions, ReplaceOverlayOptions, FileSystemOptions, GenerateOptions, BatchesOptions>(args)
                 .WithParsed<PatchOptions>(options => HandleWorkerExecution(new core.cli.workers.Patcher(), options))
                 .WithParsed<CompileOptions>(options => HandleWorkerExecution(new core.cli.workers.Compiler(), options))
                 .WithParsed<InsertDLsOptions>(options => HandleWorkerExecution(new core.cli.workers.DLsInserter(), options))
+                .WithParsed<ReplaceOverlayOptions>(options => HandleWorkerExecution(new core.cli.workers.OverlayReplacer(), options))
                 .WithParsed<FileSystemOptions>(options => HandleWorkerExecution(new core.cli.workers.FileSystem(), options))
                 .WithParsed<GenerateOptions>(options => HandleWorkerExecution(new core.cli.workers.Generator(), options))
                 .WithParsed<BatchesOptions>(options => HandleWorkerExecution(new core.cli.workers.Batches(), options));

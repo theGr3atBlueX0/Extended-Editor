@@ -167,8 +167,10 @@
     <Compile Include="src\core\cli\options\InsertDLsOptions.cs" />
     <Compile Include="src\core\cli\options\PatchOptions.cs" />
     <Compile Include="src\core\cli\CLIWorker.cs" />
+    <Compile Include="src\core\cli\options\ReplaceOverlayOptions.cs" />
     <Compile Include="src\core\cli\utils\Copy.cs" />
     <Compile Include="src\core\cli\utils\FileInserter.cs" />
+    <Compile Include="src\core\cli\utils\OverlayMaker.cs" />
     <Compile Include="src\core\cli\utils\TargetParser.cs" />
     <Compile Include="src\core\cli\utils\RomUriUtils.cs" />
     <Compile Include="src\core\cli\workers\Batches.cs" />
@@ -176,6 +178,7 @@
     <Compile Include="src\core\cli\workers\DLsInserter.cs" />
     <Compile Include="src\core\cli\workers\FileSystem.cs" />
     <Compile Include="src\core\cli\workers\Generator.cs" />
+    <Compile Include="src\core\cli\workers\OverlayReplacer.cs" />
     <Compile Include="src\core\cli\workers\Patcher.cs" />
     <Compile Include="src\core\Compression.cs" />
     <Compile Include="src\core\ConsoleUtils.cs" />
